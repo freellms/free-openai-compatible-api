@@ -1,10 +1,10 @@
 <p align="center">
   <h1 align="center">Free OpenAI-Compatible API — Drop-in ChatGPT API Replacements</h1>
-  <p align="center"><strong>Use the OpenAI SDK against free providers</strong> — Groq, Gemini, Mistral, Cohere, OpenRouter, and 25+ more. No OpenAI bill, no credit card.</p>
+  <p align="center"><strong>Use the OpenAI SDK against free providers</strong> — Groq, Gemini, Mistral, Cohere, OpenRouter, and more (29 providers in total). No OpenAI bill, no credit card.</p>
 </p>
 
 <p align="center">
-  <a href="http://freellms.org/" target="_blank" rel="noopener"><strong>🌐 Browse all OpenAI-compatible free APIs at freellms.org</strong></a>
+  <a href="https://freellms.org/providers/" target="_blank" rel="noopener"><strong>🌐 Browse all OpenAI-compatible free APIs at freellms.org</strong></a>
 </p>
 
 ---
@@ -13,7 +13,7 @@
 
 Any API that accepts the OpenAI Chat Completions request format (`/v1/chat/completions`, `messages`, `model`, `apiKey`). You can swap `https://api.openai.com/v1` for any provider below and your code keeps working — for free.
 
-> **Full directory of OpenAI-compatible providers:** <a href="http://freellms.org/" target="_blank" rel="noopener">freellms.org</a>
+> **Full directory of OpenAI-compatible providers:** <a href="https://freellms.org/providers/" target="_blank" rel="noopener">freellms.org/providers</a>
 
 ---
 
@@ -36,7 +36,7 @@ Any API that accepts the OpenAI Chat Completions request format (`/v1/chat/compl
 | Z AI (Zhipu) | `https://open.bigmodel.cn/api/paas/v4` | Free tier | ✅ Full |
 | DeepSeek | `https://api.deepseek.com/v1` | Free tier | ✅ Full |
 
-> **All base URLs + free API keys:** <a href="http://freellms.org/" target="_blank" rel="noopener">freellms.org</a>
+> **All base URLs + free API keys:** <a href="https://freellms.org/providers/" target="_blank" rel="noopener">freellms.org/providers</a>
 
 ---
 
@@ -53,7 +53,7 @@ from openai import OpenAI
 # After: free Groq (no credit card)
 client = OpenAI(
     base_url="https://api.groq.com/openai/v1",   # free OpenAI-compatible API
-    api_key="YOUR_FREE_KEY",                      # get at freellms.org
+    api_key="YOUR_FREE_KEY",                      # get at console.groq.com/keys
 )
 
 response = client.chat.completions.create(
@@ -67,7 +67,7 @@ print(response.choices[0].message.content)
 
 ```bash
 export OPENAI_BASE_URL="https://api.groq.com/openai/v1"
-export OPENAI_API_KEY="your-free-key"            # freellms.org
+export OPENAI_API_KEY="your-free-key"            # console.groq.com/keys
 codex --model "llama-3.3-70b-versatile"
 ```
 
@@ -77,18 +77,18 @@ codex --model "llama-3.3-70b-versatile"
 Settings → Models → Add Model
   Model name: llama-3.3-70b-versatile
   Base URL: https://api.groq.com/openai/v1
-  API key: your-free-key                        # freellms.org
+  API key: your-free-key                        # console.groq.com/keys
 ```
 
 ### Claude Code
 
 ```bash
 export ANTHROPIC_BASE_URL="https://openrouter.ai/api"
-export ANTHROPIC_AUTH_TOKEN="sk-or-v1-your-key"  # openrouter.ai/keys
+export ANTHROPIC_AUTH_TOKEN="sk-or-v1-your-key"  # openrouter.ai/workspaces/default/keys
 export ANTHROPIC_API_KEY=""
 ```
 
-> **Step-by-step config for every tool:** <a href="http://freellms.org/" target="_blank" rel="noopener">freellms.org</a>
+> **Step-by-step config for every tool:** <a href="https://freellms.org/config/" target="_blank" rel="noopener">freellms.org/config</a> — see also the <a href="https://github.com/freellms/awesome-freellm-apis/blob/main/code-examples/claude-code.md" target="_blank" rel="noopener">Claude Code guide</a> (Claude Code requires an Anthropic-compatible endpoint).
 
 ---
 
@@ -100,18 +100,18 @@ export ANTHROPIC_API_KEY=""
 - **Multi-provider** — switch Groq → Gemini → Mistral by changing one URL
 - **Works everywhere** — Cursor, Codex, Claude Code, Aider, Cline, Open WebUI
 
-Browse all OpenAI-compatible providers, get free keys, and copy config snippets at <a href="http://freellms.org/" target="_blank" rel="noopener">**freellms.org**</a>.
+Browse all OpenAI-compatible providers, get free keys, and copy config snippets at <a href="https://freellms.org/providers/" target="_blank" rel="noopener">**freellms.org**</a>.
 
 ---
 
 ## Related Resources
 
-- <a href="http://freellms.org/" target="_blank" rel="noopener">Free LLM API keys</a>
-- <a href="http://freellms.org/" target="_blank" rel="noopener">Free AI proxy gateway</a>
-- <a href="http://freellms.org/" target="_blank" rel="noopener">Free LLM models</a>
-- <a href="http://freellms.org/" target="_blank" rel="noopener">Awesome free AI agents</a>
-- <a href="http://freellms.org/" target="_blank" rel="noopener">Awesome free LLM APIs</a>
+- <a href="https://github.com/freellms/free-llm-api-keys" target="_blank" rel="noopener">Free LLM API keys</a>
+- <a href="https://github.com/freellms/free-ai-proxy-gateway" target="_blank" rel="noopener">Free AI proxy gateway</a>
+- <a href="https://github.com/freellms/free-llm-models" target="_blank" rel="noopener">Free LLM models</a>
+- <a href="https://github.com/freellms/awesome-free-ai-agents" target="_blank" rel="noopener">Awesome free AI agents</a>
+- <a href="https://github.com/freellms/awesome-freellm-apis" target="_blank" rel="noopener">Awesome free LLM APIs</a>
 
 ## License
 
-MIT — provider data sourced from <a href="http://freellms.org/" target="_blank" rel="noopener">freellms.org</a>, updated daily.
+MIT — provider data sourced from <a href="https://freellms.org/" target="_blank" rel="noopener">freellms.org</a>, updated daily. See [LICENSE](LICENSE).
