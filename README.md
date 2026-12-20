@@ -27,7 +27,6 @@ Any API that accepts the OpenAI Chat Completions request format (`/v1/chat/compl
 | Cohere | `https://api.cohere.com/v2` | 20 RPM | ✅ Full |
 | OpenRouter | `https://openrouter.ai/api/v1` | 1K RPD | ✅ Full |
 | NVIDIA NIM | `https://integrate.api.nvidia.com/v1` | Free tier | ✅ Full |
-| GitHub Models | `https://models.github.ai/inference` | Free tier | ✅ Full |
 | Cloudflare Workers AI | `https://api.cloudflare.com/client/v4/accounts/{id}/ai/run` | 10K neurons/day | ✅ Full |
 | Cerebras | `https://api.cerebras.ai/v1` | 5 RPM | ✅ Full |
 | Hugging Face | `https://router.huggingface.co/v1` | Free tier | ✅ Full |
